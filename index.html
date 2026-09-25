@@ -1,73 +1,208 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Super Mario</title>
+    <title>Meu Projeto 1° Ano</title>
     <style>
         header {
-            background-color: #e60012;
-            color: #ffffff;
+            background-color: #8dacce;
+            color: #FFFFFF;
             text-align: center;
-            max-width: 1750px;
+            max-width: 800px;
             margin: 0 auto;
-            padding: 3px;
+            padding: 16px;
+        }
+
+        main {
+            background-color: #593f96;
+            color: #183C63;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        article{
+            display: flex;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Meu blog sobre o 1° Ano</h1>
+        <p>Vou compartilhar conhecimentos sobre meus alunos</p>
+    </header>
+    <main>
+        <article>
+            <img src="https://media.tribunadointerior.com.br/2024/09/0ffba13b-estudantes_transito_peabiru-2.jpg&quot;
+                alt="img turma">
+            <div>
+                <h2>Meu primeiro post</h2>
+                <p class="artigo-autor">Por: Marcelo Paludetto</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de
+                    tecnologia.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+        <article>
+            <img src="imagem-blog.png"
+                alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
+            <div>
+                <h2>Meu segundo post</h2>
+                <p class="artigo-autor">Por: Marcelo Paludetto</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de
+                    tecnologia.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            if (curtiu === false){
+                texto.textContent++;
+                curtiu = true;
+            } else{
+                texto.textContent--;
+                curtiu = false;
+            }
+        }
+    })
+
+
+</script>
+
+</html>
+
+Postada por JOAO PEDRO ALVES DE ANDRADE
+JOAO PEDRO ALVES DE ANDRADE
+Criado em: 18 de set.18 de set.
+Professora esta entregue, fiz 80% dentro do prazo, dai fica um ponto a mais na nota segundo tri né teacher.
+
+
+ <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>curioidades da introdução a programação</title>
+    <style>
+        header{
+            background-color: rgb(44, 42, 165);
+            color: antiquewhite;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+            border: 5px solid red;
         }
         main {
-            display: flex;
-            max-width: 1000px;
+            background-color: blue;
+            color: antiquewhite;
+            max-width: 800px;
             margin: 0 auto;
-        }
-        article {
-            display: flex;
+            padding: 16px;  
+            display: flex;  
         }
         img {
-            width: 495px;
-            height: 250px;
+            width: 600px;
+            height: 600px;
+        }
+        .artigo-autor {
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>SUPER MARIO</h1>
-        <p>O encanador mais famoso do mundo dos videogames e a mascote oficial da Nintendo.</p>
-    </header>
-    <main>
-        <article>
-            <div>
-                <h2>Super Mario: História e Sucesso no Reino dos Cogumelos</h2>
-                <p>Criado por Shigeru Miyamoto em 1981, o personagem Mario estreou no jogo Donkey Kong antes de estrelar sua própria franquia. Ao lado de seu irmão Luigi, ele enfrenta desafios e vilões como Bowser para salvar a Princesa Peach no Reino dos Cogumelos. Com décadas de inovação, a franquia revolucionou o gênero de jogos de plataforma e se tornou um dos maiores fenômenos da cultura pop mundial.</p>
-                <button>🍄 <span>0</span></button>
-            </div>
-        </article>
-        
-        <article>
-            <div>
-                <h2>Super Mario: História e Sucesso no Reino dos Cogumelos</h2>
-                <p>Criado por Shigeru Miyamoto em 1981, o personagem Mario estreou no jogo Donkey Kong antes de estrelar sua própria franquia. Ao lado de seu irmão Luigi, ele enfrenta desafios e vilões como Bowser para salvar a Princesa Peach no Reino dos Cogumelos. Com décadas de inovação, a franquia revolucionou o gênero de jogos de plataforma e se tornou um dos maiores fenômenos da cultura pop mundial.</p>
-                <button>🍄 <span>0</span></button>
-            </div>
-        </article>
+  <h1>minha pagina</h1>  
+  <p>vou compartilhar curiosiades sobre introdução a computação </p>
+   </header>
     </main>
+    <img src="imagem.blog.png" alt=""Curiosidades sobre Introdução à Programação" em letras grandes, brancas e com uma fonte moderna sem serifa. Ao redor do título, há pequenos ícones flutuantes que remetem ao universo do desenvolvimento de software: um par de chaves e barras de código { }, uma tela de computador minimalista exibindo uma linha de código fictícia, e o desenho estilizado de um cérebro iluminado conectado por circuitos. A composição visual é limpa, organizada e utiliza tons contrastantes de azul, branco e detalhes em amarelo para facilitar a leitura.">
+<div>
+
+    <h2>primeiro topico</h2>
+<p class="artigo-autor">joão pedro alves </p>
+<p>boas vindas a minhas curioidades de introdução a programação</p>
+<button>❤ <span>0</span></button>
+<button>👍 <span>0</span></button>
+</div>
+ 
+<main>
+</body>
 <script>
     const botoes = document.querySelectorAll("button");
-
+   
     botoes.forEach( function(botao){
-    let curtiu = false;
-    botao.addEventListener("click", botaoClicado);
-    function botaoClicado() {
-        console.log("Botão clicado com sucesso!");
-        let text = botao.querySelector("span");
-
-        if (curtiu === false){
-            text.textContent++;
-            curtiu = true;
-        } else {
-            text.textContent--;
-            curtiu = false;
+        botao.addEventListener("click" , botaoClicado);
+        function botaoClicado(){
+        console.log("fui clicado");
+        let texto = botao.querySelector("span");
+        texto.textContent++;
         }
-    }
-})
+    })
+
 </script>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>curioidades da introdução a programação</title>
+    <style>
+        header{
+            background-color: rgb(44, 42, 165);
+            color: antiquewhite;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+            border: 5px solid red;
+        }
+        main {
+            background-color: blue;
+            color: antiquewhite;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;    
+        }
+        img {
+            width: 600px;
+            height: 600px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+  <h1>minha pagina</h1>  
+  <p>vou compartilhar curiosiades sobre introdução a computação </p>
+   </header>
+    </main>
+    <img src="imagemblog.png" alt=""Curiosidades sobre Introdução à Programação" em letras grandes, brancas e com uma fonte moderna sem serifa. Ao redor do título, há pequenos ícones flutuantes que remetem ao universo do desenvolvimento de software: um par de chaves e barras de código { }, uma tela de computador minimalista exibindo uma linha de código fictícia, e o desenho estilizado de um cérebro iluminado conectado por circuitos. A composição visual é limpa, organizada e utiliza tons contrastantes de azul, branco e detalhes em amarelo para facilitar a leitura.">
+<h2>primeiro topico</h2>
+<p>por: joão pedro alves </p>
+<p>boas vindas a minhas curioidades de introdução a programação</p>
+  <main>
 </body>
 </html>
