@@ -16,8 +16,13 @@
             }
         }
     })
-const btnemaEscuro = document.querySelector (".btn-tema-escuro");
+const btnTemaEscuro = document.querySelector (".btn-tema-escuro");
 btnTemaEscuro.addEventistener("click", mudaTema) ;
 funcion mudaTema() {
 const corpoPagina = document.body;
-    if (corpopagina
+    if (corpoPagin.classiList.contais(tema-escuro)) {
+        (corpoPagina.classList.remove("tema-escuro"));
+    } else {
+        corpoPagina.classList.add("tema-escuro")
+    }
+}
